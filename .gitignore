@@ -1,0 +1,15 @@
+node_modules/
+dist/
+android/.gradle/
+android/local.properties
+android/key.properties
+android/**/*.jks
+android/**/*.keystore
+android/app/google-services.json
+.env
+.env.*
+!.env.android.example
+backend/.venv/
+backend/vitalis.db
+__pycache__/
+*.py[cod]
